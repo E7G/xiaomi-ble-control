@@ -86,19 +86,6 @@ Home Assistant 自定义集成，通过本机蓝牙或 **ESPHome 主动蓝牙代
 Token 存在 HA 的 config entry 中，配置界面使用密码输入框；诊断信息不含凭据。
 不要把 token、HA `.storage`、SSH 密码或米家抓包上传到 GitHub。
 
-## 从 Gateway3 F11 实验版迁移
-
-1. 备份 HA 配置和 `custom_components/xiaomi_gateway3`。
-2. 删除 `configuration.yaml` 中 `xiaomi_gateway3.ble_fans` 的对应 F11 项。
-   不要删除其他 Gateway3 设备/配置。
-3. 重启 HA，让旧控制器释放蓝牙连接。
-4. 添加本集成，填相同 MAC/token。
-5. 如原风扇实体仍占用 `fan.aivi_f11_pro`，删除旧实体后将新实体 ID 改回原 ID，
-   即可继续沿用引用此实体 ID 的卡片和自动化。
-6. 成功后可恢复官方 Gateway3 版本；本集成与它完全独立。
-
-**同一风扇只启用一个主动控制器。** 米家风扇页面也会占用唯一的 BLE 连接。
-
 ## 连接排查
 
 - ESPHome Proxy 需要支持 **active GATT connections**，不能只有被动广播转发。
