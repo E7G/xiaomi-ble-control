@@ -3,7 +3,7 @@
 Home Assistant 自定义集成，通过本机蓝牙或 **ESPHome 主动蓝牙代理** 控制
 `szxzh.fan.f11` / AIVI F11 Pro。
 
-**无需小米网关，无需 XiaomiGateway3，无需小米云账号。**
+**无需小米网关，无需小米云账号。**
 这是独立 HACS 集成，不是官方 `xiaomi_ble` 的替换，也未被 HA Core 收录。
 
 ## 功能
@@ -119,6 +119,5 @@ ruff check .
 - [官方 MIoT F11 规格](https://home.miot-spec.com/spec/szxzh.fan.f11)
 - [Mi Home 蓝牙开发说明](https://github.com/MiEcosystem/miot-plugin-sdk/wiki/03-%E8%93%9D%E7%89%99%E8%AE%BE%E5%A4%87%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97)
 - [Telink Mi GATT 规格](https://github.com/telink-semi/tc_ble_mesh/blob/master/vc_debug_tool/ble_lt_mesh/vendor/common/mi_api/libs/ble_spec/gatt_spec.h)
-- [原实验版](https://github.com/E7G/XiaomiGateway3/blob/master/F11.md)
 
 MIT License。非小米官方项目。
